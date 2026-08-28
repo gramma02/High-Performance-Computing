@@ -1,0 +1,7 @@
+To run the project and get the results on your pc:
+	./run.sh
+All the results will appear an a file with name:
+	ALL_RESULTS
+
+
+The files uploaded are written in the report.
